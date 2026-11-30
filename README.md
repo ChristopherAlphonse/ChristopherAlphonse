@@ -1,5 +1,5 @@
 <p align="center">
-  <i>Try <a href="https://github.com/ChristopherAlphonse/adadex">Adadex</a> and the <a href="https://github.com/ChristopherAlphonse/calphonse-skills/tree/main/factory">factory skill</a>, looking for feedback.</i>
+  <i>Try <a href="https://github.com/ChristopherAlphonse/adadex">Adadex</a> and [Alphonse](https://github.com/ChristopherAlphonse/Alphonse), looking for feedback.</i>
 </p>
 
 
