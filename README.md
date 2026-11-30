@@ -1,5 +1,5 @@
 <p align="center">
-  <i>Try <a href="https://github.com/ChristopherAlphonse/adadex">Adadex</a> and [Alphonse](https://github.com/ChristopherAlphonse/Alphonse), looking for feedback.</i>
+  <i>Try <a href="https://github.com/ChristopherAlphonse/adadex">Adadex</a> and <a href="https://github.com/ChristopherAlphonse/Alphonse">Alphonse</a>, looking for feedback.</i>
 </p>
 
 
