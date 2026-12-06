@@ -1,5 +1,5 @@
 <p align="center">
-  <i>Try <a href="https://github.com/ChristopherAlphonse/adadex">Adadex</a> and <a href="https://github.com/ChristopherAlphonse/Alphonse">Alphonse</a>, looking for feedback.</i>
+  <i>Try  <a href="https://github.com/ChristopherAlphonse/Alphonse">Alphonse</a>, looking for feedback.</i>
 </p>
 
 
@@ -10,8 +10,6 @@ software engineering<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂mastering aws, terraform, c# .net and angular day by day<br>
 
 open source<br>
-﹂**Creator of [Adadex](https://github.com/ChristopherAlphonse/adadex)**: AI coding agent orchestration<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂multiple terminal sessions with scoped context, todo lists, and parent-worker coordination<br>
 ﹂**Published [Azalais Dark](https://marketplace.visualstudio.com/items?itemName=ChristopherAlphonse.azalais-dark-theme) and [SQLite Peek](https://marketplace.visualstudio.com/items?itemName=ChristopherAlphonse.sqlite-peek)** to the VS Code Marketplace<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂auto-released from GitHub Actions on every merge to main<br>
 
