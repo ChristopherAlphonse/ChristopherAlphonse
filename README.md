@@ -59,9 +59,9 @@ open source<br>
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ChristopherAlphonse/adadex"><b>adadex</b></a><br />
-      <sub>AI coding agent orchestration: multiple terminal sessions with scoped context, todo lists and parent-worker coordination</sub><br />
-      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=agents%20%7C%20orchestration&labelColor=a855f7&color=111827" alt="focus agents%20%7C%20orchestration" />
+      <a href="https://github.com/ChristopherAlphonse/Alphonse"><b>Alphonse</b></a><br />
+      <sub>Agent skills and a local board for AI coding agents: agents do the work, a script checks the evidence, you approve the steps that matter</sub><br />
+      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=agents%20%7C%20skills&labelColor=a855f7&color=111827" alt="focus agents%20%7C%20skills" />
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ChristopherAlphonse/calphonse-skills"><b>calphonse-skills</b></a><br />
